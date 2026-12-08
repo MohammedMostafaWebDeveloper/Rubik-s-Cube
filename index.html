@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cube Corner: All About the Rubik's Cube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation: each link jumps to the section whose id matches -->
+  <header>
+    <h2>Cube Corner</h2>
+    <nav>
+      <a href="#home">Cubes</a>
+      <a href="#algorithms">3x3 Algorithms</a>
+      <a href="#history">History</a>
+      <a href="#records">World Records</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= ALGORITHMS PAGE ================= -->
+    <section class="page" id="algorithms">
+      <div class="page-title">
+        <div class="container">
+          <h1>3x3 Algorithms</h1>
+          <p class="subtitle">An algorithm is a fixed sequence of turns that changes only a few pieces and leaves the rest of your progress alone.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+
+          <div class="notation">
+            <h2>How to read the notation</h2>
+            <p>Each letter is a face, turned a quarter turn clockwise as if you were looking straight at it.</p>
+            <ul>
+              <li><strong>R, L, U, D, F, B</strong>: Right, Left, Up, Down, Front, Back</li>
+              <li><strong>R'</strong>: counterclockwise turn (say "R prime")</li>
+              <li><strong>R2</strong>: half turn (180 degrees)</li>
+              <li><strong>M</strong>: the middle slice, turned like L</li>
+              <li><strong>x</strong>: rotate the whole cube like R</li>
+            </ul>
+          </div>
+
+          <h2 class="algorithms-heading">Beginner method</h2>
+
+          <div class="algorithm">
+            <h3>Sexy move</h3>
+            <p>The building block of many algorithms. Repeat it to insert white corners.</p>
+            <code class="moves">R U R' U'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Middle edge, right</h3>
+            <p>Moves an edge from the top layer into the right slot of the middle layer.</p>
+            <code class="moves">U R U' R' U' F' U F</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Middle edge, left</h3>
+            <p>The mirror image of the move above.</p>
+            <code class="moves">U' L' U L U F U' F'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Yellow cross</h3>
+            <p>Makes the yellow cross on top. Repeat it until the cross appears.</p>
+            <code class="moves">F R U R' U' F'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Sune</h3>
+            <p>Turns the yellow corners face up. Repeat until all four are yellow.</p>
+            <code class="moves">R U R' U R U2 R'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Position corners</h3>
+            <p>Moves the last layer corners into their correct spots.</p>
+            <code class="moves">U R U' L' U R' U' L</code>
+          </div>
+
+          <h2 class="algorithms-heading">PLL: finishing the last layer</h2>
+          <p>Advanced solvers finish with one of 21 PLL algorithms. Here are the most common ones.</p>
+
+          <div class="algorithm">
+            <h3>T-perm</h3>
+            <p>Swaps two corners and two edges. One of the most famous algorithms.</p>
+            <code class="moves">R U R' U' R' F R2 U' R' U' R U R' F'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Y-perm</h3>
+            <p>Swaps two diagonal corners and two edges.</p>
+            <code class="moves">F R U' R' U' R U R' F' R U R' U' R' F R F'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Jb-perm</h3>
+            <p>Swaps two adjacent corners and two edges.</p>
+            <code class="moves">R U R' F' R U R' U' R' F R2 U' R'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Ua-perm</h3>
+            <p>Cycles three edges clockwise.</p>
+            <code class="moves">R U' R U R U R U' R' U' R2</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Ub-perm</h3>
+            <p>Cycles three edges the other way.</p>
+            <code class="moves">R2 U R U R' U' R' U' R' U R'</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>H-perm</h3>
+            <p>Swaps opposite pairs of edges.</p>
+            <code class="moves">M2 U M2 U2 M2 U M2</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Z-perm</h3>
+            <p>Swaps two pairs of adjacent edges.</p>
+            <code class="moves">M' U M2 U M2 U M' U2 M2</code>
+          </div>
+
+          <div class="algorithm">
+            <h3>Aa-perm</h3>
+            <p>Cycles three corners and leaves the edges in place.</p>
+            <code class="moves">x R' U R' D2 R U' R' D2 R2</code>
+          </div>
+
+          <p class="note">Tip: practice each algorithm slowly before trying to go fast. Speed comes from smooth, steady turning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HISTORY PAGE ================= -->
+    <section class="page" id="history">
+      <div class="page-title">
+        <div class="container">
+          <h1>The history of the Rubik's Cube</h1>
+          <p class="subtitle">It began as a teaching tool in a Budapest apartment and became one of the best-selling toys ever made.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <ul class="timeline">
+            <li>
+              <strong>1974</strong>
+              Ernő Rubik, a Hungarian architecture professor, builds the first prototype from wooden blocks and rubber bands to teach 3D movement. After scrambling it, he needs about a month to solve it.
+            </li>
+            <li>
+              <strong>1975</strong>
+              Rubik applies for a Hungarian patent for his "Magic Cube".
+            </li>
+            <li>
+              <strong>1977</strong>
+              The first Magic Cubes go on sale in Budapest toy shops.
+            </li>
+            <li>
+              <strong>1980</strong>
+              The Ideal Toy Company sells the puzzle worldwide as the Rubik's Cube. It wins major toy awards and the craze spreads.
+            </li>
+            <li>
+              <strong>1981</strong>
+              David Singmaster publishes a solution guide with the letter notation (R, U, F...) still used today.
+            </li>
+            <li>
+              <strong>1982</strong>
+              The first World Championship is held in Budapest. Minh Thai of the United States wins with a 22.95 second solve.
+            </li>
+            <li>
+              <strong>2003</strong>
+              The World Cube Association (WCA) is founded and sets official competition rules.
+            </li>
+            <li>
+              <strong>2010</strong>
+              Researchers prove with computers that any 3x3 position can be solved in 20 moves or fewer. This is called God's number.
+            </li>
+            <li>
+              <strong>2010s</strong>
+              Magnetic speed cubes and online videos draw in a new generation. Solve times fall below 5 seconds, then below 4.
+            </li>
+            <li>
+              <strong>Today</strong>
+              Hundreds of millions of cubes have been sold. See the <a href="#records">world records page</a> for how fast the best are now.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RECORDS PAGE ================= -->
+    <section class="page" id="records">
+      <div class="page-title">
+        <div class="container">
+          <h1>Top 10 world records for 3x3</h1>
+          <p class="subtitle">The ten fastest world-record performances in official WCA competition. A "single" is one solve. An "average" is the middle three of five solves.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <p>Records as of December 2026. Times are in seconds.</p>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Time</th>
+                  <th>Type</th>
+                  <th>Holder</th>
+                  <th>Where and when</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td class="time">2.51</td>
+                  <td>Single</td>
+                  <td>Xuanyi Geng (China)</td>
+                  <td>Guangzhou Grand Open, October 2026</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td class="time">2.76</td>
+                  <td>Single</td>
+                  <td>Teodor Zajder (Poland)</td>
+                  <td>Poland, 8 February 2026</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td class="time">3.05</td>
+                  <td>Single</td>
+                  <td>Xuanyi Geng (China)</td>
+                  <td>2025</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td class="time">3.08</td>
+                  <td>Single</td>
+                  <td>Yiheng Wang (China)</td>
+                  <td>XMUM Cube Open, Malaysia, 2025</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td class="time">3.13</td>
+                  <td>Single</td>
+                  <td>Max Park (USA)</td>
+                  <td>June 2023</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td class="time">3.47</td>
+                  <td>Single</td>
+                  <td>Yusheng Du (China)</td>
+                  <td>2018</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td class="time">3.51</td>
+                  <td>Average</td>
+                  <td>Yiheng Wang (China)</td>
+                  <td>Hefei Cubing League 3x3 III, 17 June 2026</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td class="time">3.84</td>
+                  <td>Average</td>
+                  <td>Xuanyi Geng (China)</td>
+                  <td>Beijing Winter 2026, 11 January 2026</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td class="time">3.91</td>
+                  <td>Average</td>
+                  <td>Yiheng Wang (China)</td>
+                  <td>Before January 2026</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td class="time">4.27</td>
+                  <td>Women's average</td>
+                  <td>Lian Yunzhi (China)</td>
+                  <td>China, September 2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="note">Records fall often, so check the World Cube Association website for the latest. Related record: the one-handed average is 6.99 seconds by Chen Zhen of China (July 2026).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOME PAGE =================
+         Home is last on purpose: the CSS hides it when another
+         page is selected (see "Page switching" in styles.css). -->
+    <section class="page" id="home">
+      <div class="hero">
+        <div class="container">
+          <h1>One puzzle. Hundreds of ways to twist it.</h1>
+          <p class="subtitle">The Rubik's Cube is far more than a 3x3 toy. Explore the whole family of twisty puzzles.</p>
+
+          <!-- 9 colored stickers; the classes set the colors -->
+          <div class="cube-face">
+            <span class="red"></span><span class="yellow"></span><span class="blue"></span>
+            <span class="green"></span><span class="orange"></span><span class="white"></span>
+            <span class="yellow"></span><span class="red"></span><span class="green"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <h2>Types of cubes</h2>
+
+          <div class="grid">
+            <div class="card">
+              <h3>2x2 Pocket Cube</h3>
+              <p>Four pieces per face. About 3.7 million positions, so it is a great first step.</p>
+            </div>
+            <div class="card">
+              <h3>3x3 Rubik's Cube</h3>
+              <p>The original, with about 43 quintillion positions. The main event in speedcubing.</p>
+            </div>
+            <div class="card">
+              <h3>4x4 Rubik's Revenge</h3>
+              <p>No fixed centers, so you build them first. It also has "parity" cases a 3x3 never has.</p>
+            </div>
+            <div class="card">
+              <h3>5x5 Professor's Cube</h3>
+              <p>Fixed centers return, with three edge pieces per side. Longer, but mostly 3x3 logic.</p>
+            </div>
+            <div class="card">
+              <h3>6x6 and 7x7</h3>
+              <p>Sold as the V-Cube 6 and 7. Group the centers and edges, then finish like a 3x3.</p>
+            </div>
+            <div class="card">
+              <h3>Pyraminx</h3>
+              <p>A four-sided pyramid with tips that twist on their own. Quick to learn.</p>
+            </div>
+            <div class="card">
+              <h3>Megaminx</h3>
+              <p>A 12-sided puzzle that works like a 3x3 with many more pieces.</p>
+            </div>
+            <div class="card">
+              <h3>Skewb</h3>
+              <p>A cube that turns around its corners instead of its faces.</p>
+            </div>
+            <div class="card">
+              <h3>Square-1</h3>
+              <p>Starts as a cube, but its pieces differ in size, so it changes shape as you turn it.</p>
+            </div>
+            <div class="card">
+              <h3>Mirror Cube</h3>
+              <p>All stickers are silver. You solve it by the size and shape of the pieces.</p>
+            </div>
+            <div class="card">
+              <h3>Rubik's Clock</h3>
+              <p>Not a cube. Set all 18 geared clocks to 12 using pins and wheels.</p>
+            </div>
+            <div class="card">
+              <h3>Gear Cube</h3>
+              <p>Turns with interlocked gears, so the faces move together in surprising ways.</p>
+            </div>
+          </div>
+
+          <h2 class="algorithms-heading">Cube facts</h2>
+          <ul class="facts">
+            <li>A 3x3 has 43,252,003,274,489,856,000 possible positions.</li>
+            <li>Every position can be solved in 20 moves or fewer ("God's number").</li>
+            <li>The six colors are white, yellow, red, orange, green and blue.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Cube Corner is an unofficial fan site. Rubik's Cube is a trademark of its owner.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
