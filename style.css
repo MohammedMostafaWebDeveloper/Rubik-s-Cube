@@ -41,7 +41,7 @@ header {
   text-align: center;
 }
 
-header h2 { color: white; margin-bottom: 0.5rem; }
+header h1 { color: white; margin-bottom: 0.5rem; }
 
 nav a {
   color: white;
@@ -52,7 +52,7 @@ nav a {
   border-radius: 6px;
 }
 
-nav a:hover { background: #fcbf49; color: #14161a; }
+nav a:hover { color: #14161a; }
 
 /* ---------- 3. Page switching (no JavaScript) ----------
    Every page is hidden. When the URL ends in #algorithms, that
@@ -72,8 +72,9 @@ nav a:hover { background: #fcbf49; color: #14161a; }
 .hero {
   background: #14161a;
   color: white;
-  padding: 3rem 0;
+  padding: 1.5rem 0;
   text-align: center;
+  border-top: 1px solid #f2f4f6;
 }
 
 .hero .subtitle { color: #b9c0c9; margin: 1rem 0 1.5rem; }
@@ -114,7 +115,7 @@ nav a:hover { background: #fcbf49; color: #14161a; }
 .card {
   background: white;
   border: 1px solid #d9dee4;
-  border-left: 8px solid #1f5fbf;
+  border-left: 8px solid #fcbf49;
   border-radius: 6px;
   padding: 1rem;
 }
@@ -153,7 +154,7 @@ nav a:hover { background: #fcbf49; color: #14161a; }
 .moves {
   display: block;
   background: #14161a;
-  color: #fcbf49;
+  color: #d62839;
   padding: 0.6rem 0.9rem;
   border-radius: 5px;
   font-family: Consolas, monospace;
@@ -165,7 +166,7 @@ nav a:hover { background: #fcbf49; color: #14161a; }
 
 .note {
   background: white;
-  border-left: 8px solid #f57c00;
+  border-left: 8px solid #14161a;
   border-radius: 6px;
   padding: 1rem;
   margin-top: 1.5rem;
@@ -174,7 +175,7 @@ nav a:hover { background: #fcbf49; color: #14161a; }
 /* ---------- 6. History ---------- */
 .timeline {
   list-style: none;
-  border-left: 6px solid #14161a;
+  border-left: 6px solid #1f5fbf;
   margin-top: 1.5rem;
 }
 
@@ -205,12 +206,12 @@ th, td {
   border-bottom: 1px solid #d9dee4;
 }
 
-th { background: #14161a; color: white; }
+th { background: #2a9d4f; color: white; }
 
 .time { font-size: 1.3rem; font-weight: bold; }
 
 /* Highlight the very best record (the first row in the table body) */
-tbody tr:first-child { background: #fff4d6; }
+tbody tr:first-child { background: #d5f0dd; }
 
 /* ---------- Footer ---------- */
 footer {
